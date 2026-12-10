@@ -5,7 +5,7 @@ var I18N = (function () {
   const IDX = { uk: 0, en: 1, pl: 2, de: 3, es: 4, pt: 5 };
   // [uk, en, pl, de, es, pt]
   const D = {
-    app_short: ['Аналітик', 'Analytics', 'Analityk', 'Analytik', 'Analítica', 'Analítica'],
+    app_short: ['Zlit', 'Zlit', 'Zlit', 'Zlit', 'Zlit', 'Zlit'],
     g_stats: ['Статистика', 'Statistics', 'Statystyki', 'Statistik', 'Estadísticas', 'Estatísticas'],
     g_grow: ['Ріст', 'Growth', 'Rozwój', 'Wachstum', 'Crecimiento', 'Crescimento'],
     g_work: ['Робота', 'Workspace', 'Praca', 'Arbeit', 'Trabajo', 'Trabalho'],
@@ -44,7 +44,7 @@ var I18N = (function () {
     signin_err: ['Не вдалося увійти', 'Sign-in failed', 'Logowanie nieudane', 'Anmeldung fehlgeschlagen', 'Error al iniciar sesión', 'Falha ao entrar'],
     signout: ['Вийти з усіх акаунтів', 'Sign out of all accounts', 'Wyloguj ze wszystkich kont', 'Von allen Konten abmelden', 'Cerrar sesión en todas las cuentas', 'Sair de todas as contas'],
     try_demo: ['Подивитися демо', 'Try the demo', 'Zobacz demo', 'Demo ansehen', 'Ver demo', 'Ver demonstração'],
-    welcome_t: ['Аналітика вашого каналу', 'Your channel analytics', 'Analityka Twojego kanału', 'Analysen für deinen Kanal', 'Analíticas de tu canal', 'Análises do seu canal'],
+    welcome_t: ['Zlit — злітай з каналом', 'Zlit — take your channel higher', 'Zlit — wznieś swój kanał wyżej', 'Zlit — bring deinen Kanal nach oben', 'Zlit — haz despegar tu canal', 'Zlit — faça seu canal decolar'],
     welcome_p: ['Статистика, поради, ключові слова й конкуренти — на телефоні й комп\'ютері. Увійдіть акаунтом Google, до якого прив\'язаний канал.', 'Stats, advice, keywords and competitors — on phone and computer. Sign in with the Google account that owns your channel.', 'Statystyki, porady, słowa kluczowe i konkurencja — na telefonie i komputerze. Zaloguj się kontem Google, do którego należy kanał.', 'Statistiken, Tipps, Keywords und Konkurrenz — auf Handy und Computer. Melde dich mit dem Google-Konto deines Kanals an.', 'Estadísticas, consejos, palabras clave y competencia — en móvil y ordenador. Inicia sesión con la cuenta de Google de tu canal.', 'Estatísticas, dicas, palavras-chave e concorrência — no celular e no computador. Entre com a conta Google do seu canal.'],
     demo_note: ['Це демо з вигаданими даними. Щоб побачити свій канал, програмі потрібен ключ Google (див. Налаштування).', 'This is a demo with sample data. To see your channel, the app needs a Google key (see Settings).', 'To demo z przykładowymi danymi. Aby zobaczyć swój kanał, aplikacja potrzebuje klucza Google (Ustawienia).', 'Dies ist eine Demo mit Beispieldaten. Für deinen Kanal braucht die App einen Google-Schlüssel (Einstellungen).', 'Es una demo con datos de ejemplo. Para ver tu canal, la app necesita una clave de Google (Ajustes).', 'Esta é uma demonstração com dados de exemplo. Para ver seu canal, o app precisa de uma chave do Google (Configurações).'],
     demo_setup: ['Зараз демо-режим: ключ Google ще не вписано в config.js.', 'Demo mode: the Google key is not yet set in config.js.', 'Tryb demo: klucz Google nie jest jeszcze wpisany w config.js.', 'Demo-Modus: Der Google-Schlüssel fehlt noch in config.js.', 'Modo demo: aún no se ha puesto la clave de Google en config.js.', 'Modo demonstração: a chave do Google ainda não está em config.js.'],

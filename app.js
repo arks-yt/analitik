@@ -61,7 +61,7 @@
     moon: '<path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/>', back: '<path d="M15 5l-7 7 7 7"/>', chev: '<path d="M7 10l5 5 5-5"/>',
     plus: '<path d="M12 5v14M5 12h14"/>', trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>', ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>',
     print: '<path d="M7 9V3h10v6M7 17H4v-6a2 2 0 012-2h12a2 2 0 012 2v6h-3"/><rect x="7" y="14" width="10" height="7" rx="1"/>', check: '<path d="M5 12l5 5 9-10"/>',
-    logo: '<path d="M4 19V11M10 19V6M16 19v-5M20 19H3" stroke-width="2.4"/>', google: '',
+    logo: '<defs><linearGradient id="zg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00e0ff"/><stop offset="1" stop-color="#8a5bff"/></linearGradient></defs><rect x="4" y="13" width="3.2" height="7" rx="1.4" fill="url(#zg)" stroke="none"/><rect x="10.4" y="9" width="3.2" height="11" rx="1.4" fill="url(#zg)" stroke="none"/><path d="M16.8 19.6V5.6" stroke="url(#zg)" stroke-width="3.2"/><path d="M14.4 8l2.4-2.6L19.2 8" stroke="url(#zg)" stroke-width="2.4"/>', google: '',
   };
   const ic = (k) => '<svg viewBox="0 0 24 24">' + (I[k] || '') + '</svg>';
 
@@ -112,12 +112,12 @@
     $('#refresh-btn').onclick = () => { cache.clear(); const ch = curCh(); if (ch && !API.isDemo()) API.refreshChannel(ch.id).catch(() => {}); route(); toast(t('refreshed')); };
     $('#chan-btn').onclick = (e) => { e.stopPropagation(); togglePop(); };
     document.addEventListener('click', (e) => { if (!e.target.closest('#pop')) $('#pop').hidden = true; if (e.target.id === 'sheet') $('#sheet').hidden = true; });
-    renderNav(); setTheme(st.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'), true);
+    renderNav(); setTheme(st.get('theme', 'dark'), true);
   }
   function setTheme(th, quiet) {
     document.documentElement.dataset.theme = th; st.set('theme', th);
     const b = $('#theme-btn'); if (b) b.innerHTML = ic(th === 'dark' ? 'sun' : 'moon');
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = th === 'dark' ? '#000000' : '#f5f5f7';
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = th === 'dark' ? '#07080f' : '#f5f5f7';
     if (!quiet) route();
   }
   function renderNav() {
@@ -132,6 +132,7 @@
     const ch = curCh();
     $('.cs-av').innerHTML = ch && ch.thumb ? `<img src="${esc(ch.thumb)}" alt="">` : '';
     $('.cs-name').textContent = ch ? ch.title : t('no_channel');
+    $('#chan-btn').hidden = !ch;
   }
   function togglePop() {
     const p = $('#pop');

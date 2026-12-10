@@ -1,12 +1,12 @@
 {
-  "name": "Аналітик каналу",
-  "short_name": "Аналітик",
+  "name": "Zlit — аналітика каналу",
+  "short_name": "Zlit",
   "description": "YouTube channel analytics for phone and computer",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f5f7",
-  "theme_color": "#ff0033",
+  "background_color": "#07080f",
+  "theme_color": "#07080f",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

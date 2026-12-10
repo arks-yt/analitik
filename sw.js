@@ -1,5 +1,5 @@
 // Офлайн-кеш оболонки програми + відкриття програми по натисканню на сповіщення
-const CACHE = 'yta-v1';
+const CACHE = 'zlit-v2';
 const FILES = ['./', 'index.html', 'style.css', 'config.js', 'i18n.js', 'countries.js', 'insights.js', 'demo.js', 'api.js', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
