@@ -3,42 +3,61 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<title>Аналітик каналу — політика конфіденційності</title>
-<link rel="stylesheet" href="app.css">
-<script src="theme.js"></script>
-<style>main{max-width:760px;margin:0 auto;padding:40px 24px 80px}h1{font-size:30px;letter-spacing:-.02em}h2{margin-top:28px}p,li{line-height:1.65;color:var(--text)}</style>
+<title>Zlit — політика конфіденційності</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icons/icon-192.png">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('yta.theme'))||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="stylesheet" href="style.css">
+<style>a{color:var(--accent,#22d3ee)}main{max-width:760px;margin:0 auto;padding:40px 24px 80px}h1{font-size:30px;letter-spacing:-.02em}h2{margin-top:28px}p,li{line-height:1.65;color:var(--text)}</style>
 </head>
 <body>
 <main>
 <h1>Політика конфіденційності</h1>
-<p class="muted">Розширення «Аналітик каналу для YouTube». Останнє оновлення: грудень 2026.</p>
-
+<p class="muted">Програма Zlit (аналітика YouTube-каналу). Останнє оновлення: 29 грудня 2026. <a href="#en">English version below</a></p>
 <h2>Коротко</h2>
-<p>Розширення не має власних серверів. Уся статистика, яку воно читає, зберігається <b>тільки у вашому браузері на вашому комп'ютері</b> і нікому не передається.</p>
-
-<h2>Які дані розширення читає</h2>
+<p>Zlit не має власних серверів. Програма працює у вашому браузері й отримує дані напряму від Google. Автор програми вашої статистики не бачить і не отримує.</p>
+<h2>До чого програма просить доступ</h2>
 <ul>
-  <li>Публічні дані YouTube: назви роликів, перегляди, теги, підписників, коментарі — так само, як їх бачить будь-який відвідувач сайту.</li>
-  <li>Статистику ваших каналів у YouTube Studio (покази, CTR, час перегляду, країни глядачів, дохід) — лише тоді, коли ви натискаєте «Оновити» або відкриваєте сторінку статистики в Studio.</li>
-  <li>Назви ваших каналів і адреси пошти Google-акаунтів, у які ви увійшли в браузері, — щоб показати, якому акаунту належить канал.</li>
+<li><b>Адреса пошти</b>: щоб показати, якому акаунту належить канал.</li>
+<li><b>YouTube (лише перегляд)</b>: назва каналу, список відео та їхні лічильники.</li>
+<li><b>Статистика YouTube (лише перегляд)</b>: перегляди, утримання, країни, джерела трафіку, покази й CTR.</li>
+<li><b>Дохід (лише перегляд)</b>: щоб показати реальний дохід, якщо канал монетизовано.</li>
+<li><b>Прихована папка програми на вашому Google Диску</b>: щоб планувальник, конкуренти й налаштування були однаковими на телефоні й комп'ютері. Інших файлів на Диску програма не бачить.</li>
 </ul>
-
-<h2>Як дані використовуються</h2>
-<p>Тільки для того, щоб показати вам графіки, оцінки й поради всередині розширення. Розширення не продає, не передає і не відправляє дані третім особам, не показує рекламу і не відстежує ваші дії на інших сайтах.</p>
-
-<h2>Звернення до сторонніх сервісів</h2>
-<p>Розширення звертається тільки до сайтів YouTube (youtube.com, studio.youtube.com, i.ytimg.com — картинки прев'ю, suggestqueries-clients6.youtube.com — підказки пошуку). Ці запити йдуть напряму з вашого браузера, як при звичайному користуванні YouTube.</p>
-
+<p>Zlit нічого не публікує і не змінює на вашому каналі. Для показів і CTR програма вмикає у вашому акаунті щоденний звіт YouTube (YouTube Reporting API).</p>
+<h2>Де зберігаються дані</h2>
+<ul>
+<li>У вашому браузері: список каналів, тимчасовий ключ входу Google (діє близько години) і копія статистики, щоб програма відкривалась швидко та без інтернету.</li>
+<li>На вашому Google Диску: планувальник, конкуренти й налаштування.</li>
+</ul>
+<h2>Кому передаються дані</h2>
+<p>Нікому. Дані не продаються, не використовуються для реклами й не передаються третім особам. Програма звертається тільки до сервісів Google і YouTube. Сама сторінка програми розміщена на GitHub Pages. Використання даних, отриманих через API Google, відповідає <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Правилам Google щодо даних користувачів</a>, зокрема вимогам обмеженого використання (Limited Use).</p>
+<p>Zlit використовує YouTube API Services. Діють <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Умови використання YouTube</a> та <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Політика конфіденційності Google</a>.</p>
 <h2>Паролі</h2>
-<p>Розширення не бачить і не зберігає ваших паролів. Вхід у Google ви виконуєте самі на сторінці Google.</p>
-
-<h2>Видалення даних</h2>
-<p>Усі дані видаляються разом із розширенням (chrome://extensions → «Видалити»).</p>
-
+<p>Zlit не бачить і не зберігає паролів. Ви входите на сторінці Google.</p>
+<h2>Як видалити дані</h2>
+<ul>
+<li>«Налаштування» → «Вийти»: стирає канали, ключ входу та копію статистики в цьому браузері.</li>
+<li>Дані сайту в налаштуваннях браузера: стирає все, разом із планувальником на цьому пристрої.</li>
+<li>Забрати доступ: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+<li>Google Диск → «Налаштування» → «Керування програмами»: видаляє приховану папку програми.</li>
+</ul>
 <h2>Зв'язок</h2>
-<p>Питання щодо конфіденційності: напишіть автору розширення через сторінку розширення в Chrome Web Store.</p>
-
-<p class="muted small">Розширення не пов'язане з YouTube чи Google LLC і не схвалене ними. YouTube — торгова марка Google LLC.</p>
+<p>Автор: <a href="https://github.com/arks-yt" target="_blank" rel="noopener">github.com/arks-yt</a>.</p>
+<p class="muted">Zlit не пов'язана з YouTube чи Google LLC і не схвалена ними. YouTube є торговою маркою Google LLC.</p>
+<hr>
+<h1 id="en">Privacy policy</h1>
+<p class="muted">Zlit (YouTube channel analytics). Last updated: 29 December 2026.</p>
+<p>Zlit has no servers of its own. It runs in your browser and gets data directly from Google. The author does not see or receive your statistics.</p>
+<ul>
+<li><b>Email address</b>: to show which account a channel belongs to.</li>
+<li><b>YouTube and YouTube Analytics, read only</b>: channel, videos, views, retention, countries, traffic sources, impressions, CTR and, for monetised channels, revenue.</li>
+<li><b>The app's own hidden Google Drive folder</b>: keeps the planner, competitors and settings the same on all your devices. Zlit cannot see your other files.</li>
+</ul>
+<p>Zlit does not post or change anything on your channel. To show impressions and CTR it turns on a daily YouTube report (YouTube Reporting API) in your account.</p>
+<p>Your browser stores the channel list, a temporary Google access key (valid for about an hour) and a copy of the statistics. Your Google Drive stores the planner, competitors and settings. Data is not sold, not used for advertising and not shared with third parties. The app page itself is hosted on GitHub Pages.</p>
+<p>Zlit's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Zlit uses YouTube API Services; the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> apply.</p>
+<p>To delete data, sign out in Settings, clear the site data in your browser, and revoke access at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Contact: <a href="https://github.com/arks-yt" target="_blank" rel="noopener">github.com/arks-yt</a>.</p>
 </main>
 </body>
 </html>
